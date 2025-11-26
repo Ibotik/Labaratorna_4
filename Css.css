@@ -1,0 +1,89 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    background-image: url('2.png');
+    height: 100vh; 
+    overflow: hidden; 
+    position: relative;
+}
+
+
+.card {
+    background-image: url('9.png');
+    padding: 40px;
+    text-align: center;
+    width: 320px;
+    height: 298px;
+    
+    
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+   
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    
+    transform: translate(-50%, -50%);
+
+    
+    animation: floatCard 3s ease-in-out infinite;
+}
+
+
+.card h1 {
+    font-size: 24px;
+    color: #000000;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.card p {
+    font-size: 16px;
+    color: #000000;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+
+.btn {
+    background-color: #BFBFBF;
+    color: #000000;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    
+    
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+
+.btn:hover {
+    background-color: #42a5f5; 
+    transform: scale(1.05); 
+}
+
+
+@keyframes floatCard {
+    0% {
+        
+        transform: translate(-50%, -50%);
+    }
+    50% {
+        
+        transform: translate(-50%, calc(-50% - 20px));
+    }
+    100% {
+        
+        transform: translate(-50%, -50%);
+    }
+}
